@@ -1,6 +1,7 @@
-"""مسودة film.json لمهارة Nuqta Motion: كل نبضة مشهد، والكلام يظهر بزمنه.
+"""الجسر إلى مهارة Nuqta Motion.
 
-الناتج هيكل متحرك مضبوط الأزمنة، يبني عليه الوكيل الصور المكتوبة في «صورة».
+board: لوحة لمخرج Nuqta 3. كل نبضة بشعورها وشدتها ومدتها وصورتها، والمخرج يختار لها مشهداً.
+build: هيكل متحرك بالكلام وحده، لمراجعة الأزمنة على الشاشة. ليس فيلماً.
 """
 import re
 
@@ -23,10 +24,38 @@ def plain(t):
     return ' '.join(re.findall(r'\w+', re.sub('[\u064b-\u0652\u0640]', '', t)))
 
 
-def build(sc):
-    from nafas import captions
+def shape(sc):
     m = re.match(r'\s*(\d+)\s*[x×]\s*(\d+)', sc['meta'].get('المقاس', ''))
     size = [int(m[1]), int(m[2])] if m else ([1080, 1920] if VERTICAL.search(sc['meta'].get('المنصة', '')) else [1920, 1080])
+    return size
+
+
+def board(sc):
+    from nafas import captions
+    beats = [b for b in sc['beats'] if b['lines']]
+    caps = list(captions(sc))
+    out = []
+    top = max(range(len(beats)), key=lambda i: (beats[i]['level'] if beats[i]['level'] is not None else 5, i))
+    for i, b in enumerate(beats):
+        t0 = 0.0 if i == 0 else b['start']
+        t1 = beats[i + 1]['start'] if i + 1 < len(beats) else sc['total'] + .8
+        mine = [c for c in caps if t0 - 1e-6 <= c[0] < t1 - 1e-6]
+        said = [re.sub(r'[.،:؛…]+$', '', c[2]) for c in mine]
+        scr = b['notes'].get('شاشة')
+        x = {'name': b['name'], 'text': list(scr) if scr else said[:1], 'feel': b['emotion'] or '', 'verb': '',
+             'level': b['level'] if b['level'] is not None else 5, 'dur': round(t1 - t0, 3)}
+        if i == top:
+            x['peak'] = True
+        if b['notes'].get('صورة'):
+            x['visual'] = ' / '.join(b['notes']['صورة'])
+        x['said'] = [[round(c[0] - t0, 2), t] for c, t in zip(mine, said)]
+        out.append(x)
+    return {'title': sc['meta'].get('العنوان') or sc['meta'].get('الموضوع') or '', 'strategy': '', 'size': shape(sc), 'fps': 30, 'beats': out}
+
+
+def build(sc):
+    from nafas import captions
+    size = shape(sc)
     tall = size[1] > size[0]
     unit = min(size) / 9
     wide = size[0] / unit - 1.4

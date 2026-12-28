@@ -8,7 +8,7 @@
 
 </div>
 
-![version](https://img.shields.io/badge/version-1.0.0-0b7a75) ![test](https://github.com/ahmedmetwali1/nafas-script/actions/workflows/test.yml/badge.svg) ![license](https://img.shields.io/badge/license-MIT-10201f)
+![version](https://img.shields.io/badge/version-1.1.0-0b7a75) ![test](https://github.com/ahmedmetwali1/nafas-script/actions/workflows/test.yml/badge.svg) ![license](https://img.shields.io/badge/license-MIT-10201f)
 
 ![pulse](docs/pulse.png)
 
@@ -82,7 +82,7 @@ python scripts/nafas.py blind s.md --to 3          # only what a viewer has hear
 python scripts/nafas.py pulse s.md                 # the picture above
 python scripts/nafas.py voice s.md -o voice.md     # sheet for Google AI Studio
 python scripts/nafas.py sync  s.md voice.wav       # real timing of every line
-python scripts/nafas.py film  s.md --timing timing.json -o film.json   # draft for Nuqta Motion
+python scripts/nafas.py board s.md --timing timing.json -o board.json  # feelings, levels and timings for the Nuqta Motion director
 ```
 
 <div dir="rtl">

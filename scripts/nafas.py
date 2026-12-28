@@ -10,7 +10,8 @@
   nafas.py calibrate s.md voice.wav     سرعة صوتك أنت
   nafas.py sync    s.md voice.wav       أزمنة كل سطر من الصوت الفعلي (timing.json)
   nafas.py srt     s.md -o s.srt        ترجمة مكتوبة
-  nafas.py film    s.md -o film.json    مسودة فيديو لمهارة Nuqta Motion
+  nafas.py board   s.md -o board.json   لوحة لمخرج Nuqta Motion 3: شعور كل نبضة وشدتها ومدتها
+  nafas.py film    s.md -o film.json    هيكل بالكلام وحده لمراجعة الأزمنة
   nafas.py text    s.md                 الكلام المنطوق وحده
 """
 import argparse
@@ -517,7 +518,7 @@ def main():
         if hasattr(s, 'reconfigure'):
             s.reconfigure(encoding='utf-8')
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices='new check blind hooks pulse voice calibrate sync srt film text'.split())
+    ap.add_argument('cmd', choices='new check blind hooks pulse voice calibrate sync srt board film text'.split())
     ap.add_argument('file')
     ap.add_argument('audio', nargs='?')
     ap.add_argument('-o', '--out')
@@ -591,6 +592,10 @@ def main():
         import pulse
         a.out = a.out or str(Path(a.file).with_suffix('.pulse.html'))
         emit(pulse.render(sc, check(sc)))
+    elif a.cmd == 'board':
+        import film
+        a.out = a.out or 'board.json'
+        emit(json.dumps(film.board(sc), ensure_ascii=False, indent=1))
     elif a.cmd == 'film':
         import film
         a.out = a.out or 'film.json'

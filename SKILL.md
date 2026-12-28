@@ -49,7 +49,7 @@ metadata:
 
 **٩. القياس والمشاهدة العمياء.** أدناه.
 
-**١٠. التسليم.** الاسكربت، ثم ثلاث افتتاحيات بديلة، ثم ما يحتاج تأكيداً من صاحبه. اعرض `voice` و`film` كخطوة تالية.
+**١٠. التسليم.** الاسكربت، ثم ثلاث افتتاحيات بديلة، ثم ما يحتاج تأكيداً من صاحبه. اعرض `voice` و`board` كخطوة تالية.
 
 ## صيغة الملف
 
@@ -92,8 +92,10 @@ python scripts/nafas.py voice s.md -o voice.md
 python scripts/nafas.py calibrate s.md voice.wav
 python scripts/nafas.py sync s.md voice.wav   # timing.json، ثم --timing timing.json مع أي أمر
 python scripts/nafas.py srt s.md -o s.srt
-python scripts/nafas.py film s.md -o film.json
+python scripts/nafas.py board s.md -o board.json   # للفيديو: لوحة لمهارة Nuqta Motion
 ```
+
+**من الاسكربت إلى الفيديو:** `board.json` يحمل شعور كل نبضة وشدتها ومدتها وصورتها إلى مخرج [Nuqta Motion](https://github.com/ahmedmetwali1/nuqta-motion) ‏(3.0 أو أحدث). أكمل `verb` لكل نبضة: ما الذي يحدث فعلاً؟ ثم شغّل عنده `director.py suggest board.json`، وهو يرشح مشاهد مختلفة لكل نبضة. أمر `film` يعطي هيكلاً بالكلام وحده لمراجعة الأزمنة، ولا يصلح فيديو نهائياً.
 
 `check` يرى الصنعة لا الموهبة. ملاحظات ◦ قد تكون اختياراً مقصوداً: كلمة فصيحة للسخرية، تكرار للإيقاع. لا تُفسد جملة حية لإرضائه، ولا تخبر المستخدم أن نصه «سينتشر» لأن الفحص سليم.
 

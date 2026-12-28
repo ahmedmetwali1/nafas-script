@@ -104,7 +104,7 @@ def test_exports():
             fake_voice(sc, wav)
             run = lambda *a: subprocess.run([sys.executable, str(ROOT / 'scripts/nafas.py'), *map(str, a)], check=True, capture_output=True)
             run('sync', p, wav, '-o', tim)
-            for cmd in ('film', 'srt', 'pulse', 'voice'):
+            for cmd in ('board', 'film', 'srt', 'pulse', 'voice'):
                 run(cmd, p, '-o', Path(d) / cmd, '--timing', tim)
             film = json.loads((Path(d) / 'film').read_text(encoding='utf-8'))
             total = json.loads(tim.read_text(encoding='utf-8'))['audio']
@@ -113,6 +113,10 @@ def test_exports():
                 assert s['dur'] > 0
                 for l in s['layers']:
                     assert l['at'] >= 0 and l.get('out', s['dur']) <= s['dur'] + 1e-6 and l['at'] < l.get('out', s['dur'])
+            B = json.loads((Path(d) / 'board').read_text(encoding='utf-8'))['beats']
+            assert abs(sum(b['dur'] for b in B) - total - .8) < .05
+            assert sum(bool(b.get('peak')) for b in B) == 1
+            assert all(b['text'] and b['dur'] > 0 and 0 <= b['level'] <= 10 for b in B)
             assert '<svg' in (Path(d) / 'pulse').read_text(encoding='utf-8')
 
 
