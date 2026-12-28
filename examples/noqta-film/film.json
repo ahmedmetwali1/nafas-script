@@ -1,0 +1,820 @@
+{
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "style": "cinema",
+ "fade_in": 0.0,
+ "fade_out": 0.9,
+ "scenes": [
+  {
+   "dur": 67.138,
+   "wall": false,
+   "bg": "#04060b",
+   "look": {
+    "vignette": 0.4,
+    "grain": 0.02
+   },
+   "camera": {
+    "z": [
+     [
+      0,
+      16
+     ],
+     [
+      3.620434782608696,
+      16,
+      "linear"
+     ],
+     [
+      16.369782608695655,
+      11.5,
+      "inOut"
+     ],
+     [
+      18.269782608695653,
+      16,
+      "inOut"
+     ],
+     [
+      34.54152173913044,
+      14,
+      "inOut"
+     ],
+     [
+      36.94152173913044,
+      16,
+      "inOut"
+     ],
+     [
+      50.89,
+      15,
+      "inOut"
+     ],
+     [
+      53.93978260869565,
+      13,
+      "inOut"
+     ],
+     [
+      67.138,
+      17.5,
+      "inOut"
+     ]
+    ],
+    "x": [
+     [
+      0,
+      0
+     ],
+     [
+      3.620434782608696,
+      0,
+      "linear"
+     ],
+     [
+      16.369782608695655,
+      0.9,
+      "inOut"
+     ],
+     [
+      18.269782608695653,
+      0,
+      "inOut"
+     ],
+     [
+      52.43978260869565,
+      0,
+      "linear"
+     ],
+     [
+      53.93978260869565,
+      0.6,
+      "inOut"
+     ],
+     [
+      67.138,
+      0,
+      "inOut"
+     ]
+    ]
+   },
+   "layers": [
+    {
+     "type": "swarm",
+     "count": 1800,
+     "seed": 5,
+     "size": 0.013,
+     "aperture": 1.6,
+     "glow": 0.2,
+     "opacity": 0.6,
+     "stages": [
+      {
+       "to": "dust",
+       "width": 34,
+       "depth": 20,
+       "colors": [
+        "#6f86c8",
+        "#ffe2b8"
+       ],
+       "gradient": "random",
+       "jitter": 0.08,
+       "bright": 0.09
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "ray.png",
+     "height": 28,
+     "pos": [
+      1.05,
+      0,
+      -1
+     ],
+     "rot": 7,
+     "shadow": false,
+     "blend": "add",
+     "anim": {
+      "o": [
+       [
+        0,
+        0.2
+       ],
+       [
+        16.269782608695653,
+        0.2
+       ],
+       [
+        17.369782608695655,
+        0
+       ],
+       [
+        51.83978260869565,
+        0
+       ],
+       [
+        53.639782608695654,
+        0.2
+       ],
+       [
+        67.138,
+        0.2
+       ]
+      ]
+     }
+    },
+    {
+     "type": "swarm",
+     "count": 70000,
+     "glow": 0.45,
+     "aperture": 0.35,
+     "focus": 0,
+     "stages": [
+      {
+       "to": "dot",
+       "radius": 0.05,
+       "pos": [
+        1.05,
+        0.35
+       ],
+       "color": "#a9d4ff",
+       "bright": 1.6
+      },
+      {
+       "to": "image",
+       "src": "probe.png",
+       "width": 7.2,
+       "pos": [
+        0,
+        -1.0
+       ],
+       "relief": 0.25,
+       "at": 16.969782608695652,
+       "dur": 1.7,
+       "stagger": 1.0,
+       "order": "center",
+       "spin": [
+        0,
+        3,
+        0
+       ],
+       "rot": [
+        0,
+        -14,
+        0
+       ],
+       "shimmer": 0.4,
+       "bright": 1.3
+      },
+      {
+       "to": "dot",
+       "radius": 0.07,
+       "pos": [
+        0,
+        -0.6
+       ],
+       "at": 31.041521739130438,
+       "dur": 1.3,
+       "stagger": 0.5,
+       "color": "#bfe0ff",
+       "bright": 2.2,
+       "pulse": 0.6
+      },
+      {
+       "to": "globe",
+       "radius": 3.0,
+       "pos": [
+        0,
+        -0.8
+       ],
+       "center": [
+        22,
+        12
+       ],
+       "spin": [
+        0,
+        -7,
+        0
+       ],
+       "at": 34.841521739130435,
+       "dur": 1.7,
+       "stagger": 0.8,
+       "links": [],
+       "colors": [
+        "#8fe0c8",
+        "#ffd08a",
+        "#3f6fae"
+       ]
+      },
+      {
+       "to": "dot",
+       "radius": 0.09,
+       "pos": [
+        0,
+        -0.6
+       ],
+       "at": 41.49,
+       "dur": 1.8,
+       "stagger": 0.8,
+       "color": "#cfe6ff",
+       "bright": 2.2
+      },
+      {
+       "to": "image",
+       "src": "street.png",
+       "width": 8.0,
+       "pos": [
+        0,
+        -0.9
+       ],
+       "at": 45.19,
+       "dur": 1.7,
+       "stagger": 1.0,
+       "order": "bottom",
+       "bright": 1.35,
+       "shimmer": 0.25
+      },
+      {
+       "to": "dot",
+       "radius": 0.07,
+       "pos": [
+        1.05,
+        0.35
+       ],
+       "at": 50.83978260869565,
+       "dur": 1.7,
+       "stagger": 0.9,
+       "color": "#a9d4ff",
+       "bright": 1.6
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "أين بيتك؟",
+     "size": 1.35,
+     "weight": 800,
+     "color": "#6fe0d2",
+     "space": "screen",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      -5.6
+     ],
+     "at": 0.1,
+     "enter": "fade",
+     "enter_dur": 0.35,
+     "glow": 0.2,
+     "out": 3.1,
+     "exit": "fade",
+     "exit_dur": 0.4
+    },
+    {
+     "type": "text",
+     "text": "ابحث في هذه الصورة عن بيتك",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 0.0,
+     "out": 3.62,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "سوادٌ واسع",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 3.62,
+     "out": 5.175,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "وشعاعُ ضوءٍ باهت",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 5.175,
+     "out": 7.546,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "ولا شيء آخر",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 7.546,
+     "out": 9.463,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "انظر مرةً ثانية",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 9.463,
+     "out": 12.131,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "داخل الشعاع",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 12.131,
+     "out": 13.769,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "في الرابع عشر من فبراير",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 13.769,
+     "out": 16.66,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "عام ألفٍ وتسعمئةٍ وتسعين",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 16.66,
+     "out": 20.206,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "كانت مركبةٌ اسمها فوياجر واحد",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 20.206,
+     "out": 24.331,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "تغادر جوار الكواكب",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 24.331,
+     "out": 26.695,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "وقبل أن تُطفأ كاميراتها إلى الأبد",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 26.695,
+     "out": 31.16,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "التفتت إلينا",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 31.16,
+     "out": 32.941,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "نحن",
+     "size": 1.35,
+     "weight": 800,
+     "color": "#ffd98a",
+     "space": "screen",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      -5.6
+     ],
+     "at": 35.706,
+     "enter": "fade",
+     "enter_dur": 0.35,
+     "glow": 0.2,
+     "out": 38.706,
+     "exit": "fade",
+     "exit_dur": 0.4
+    },
+    {
+     "type": "text",
+     "text": "تلك النقطة",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 32.941,
+     "out": 35.706,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "ستةُ ملياراتِ كيلومتر",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 36.969,
+     "out": 39.934,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "والأرض كلُّها لا تكاد",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 39.934,
+     "out": 42.278,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "تملأ نقطةً واحدة",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 42.278,
+     "out": 44.889,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "بيتُك هناك",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 44.889,
+     "out": 46.481,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "والشارعُ الذي تحفظه",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 46.481,
+     "out": 48.839,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "وكلُّ صوتٍ ناداك باسمك يومًا",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 48.839,
+     "out": 52.439,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "ثم أُطفئت الكاميرات",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 52.439,
+     "out": 54.922,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "وأكملت المركبة طريقها في الظلام",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 54.922,
+     "out": 59.181,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "لو التُقطت لنا صورةٌ كهذه الليلة",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 59.181,
+     "out": 63.319,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    },
+    {
+     "type": "text",
+     "text": "مع مَن تحبُّ أن تكون فيها؟",
+     "size": 0.82,
+     "weight": 700,
+     "space": "screen",
+     "align": "center",
+     "max_width": 7.6,
+     "pos": [
+      0,
+      5.3
+     ],
+     "color": "#ffffff",
+     "at": 63.319,
+     "out": 66.338,
+     "enter": "fade",
+     "enter_dur": 0.2,
+     "exit": "fade",
+     "exit_dur": 0.1,
+     "halo": 0.55
+    }
+   ]
+  }
+ ]
+}
